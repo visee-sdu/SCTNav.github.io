@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary Meta Tags -->
+  <!-- TODO: Replace with your paper title and author names -->
+  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
+  <!-- TODO: Write a compelling 150-160 character description of your research -->
+  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Add 5-10 relevant keywords for your research area -->
+  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <!-- TODO: List all authors -->
+  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <!-- TODO: Replace with your institution or lab name -->
+  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
+  <!-- TODO: Same as paper title above -->
+  <meta property="og:title" content="PAPER_TITLE">
+  <!-- TODO: Same as description above -->
+  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Replace with your actual website URL -->
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
+  <!-- TODO: Create a 1200x630px preview image and update path -->
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="KEYWORD1">
+  <meta property="article:tag" content="KEYWORD2">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- TODO: Replace with your lab/institution Twitter handle -->
+  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+  <!-- TODO: Replace with first author's Twitter handle -->
+  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
+  <!-- TODO: Same as paper title above -->
+  <meta name="twitter:title" content="PAPER_TITLE">
+  <!-- TODO: Same as description above -->
+  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Same as social preview image above -->
+  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="PAPER_TITLE">
+  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
+  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="CONFERENCE_NAME">
+  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
+
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <!-- TODO: Replace with your paper title and authors -->
+  <title>SCTNav: Scene-Constrained Monocular Navigation with Ternary Spatio-Temporal Waypoint Prediction</title>
+
+  <!-- nav_icon and App Icons -->
+  <link rel="icon" type="image/x-icon" href="static/images/nav_icon.ico">
+  <link rel="apple-touch-icon" href="static/images/nav_icon.ico">
+
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "PAPER_TITLE",
+    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "FIRST_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "SECOND_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      }
+    ],
+    "datePublished": "2024-01-01",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CONFERENCE_OR_JOURNAL_NAME"
+    },
+    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
+    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
+    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
+    "abstract": "FULL_ABSTRACT_TEXT_HERE",
+    "citation": "BIBTEX_CITATION_HERE",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "RESEARCH_AREA_1"
+      },
+      {
+        "@type": "Thing", 
+        "name": "RESEARCH_AREA_2"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Website/Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "INSTITUTION_OR_LAB_NAME",
+    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
+    "logo": "https://YOUR_DOMAIN.com/static/images/nav_icon.ico",
+    "sameAs": [
+      "https://twitter.com/YOUR_TWITTER_HANDLE",
+      "https://github.com/YOUR_GITHUB_USERNAME"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+              <!-- TODO: Replace with your paper title -->
+              <h1 class="title is-1 publication-title">SCTNav: Scene-Constrained Monocular Navigation with Ternary Spatio-Temporal Waypoint Prediction</h1>
+
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="javascript:void(0)" role="button" aria-disabled="true"
+                      class="external-link button is-normal is-rounded is-dark is-static"
+                      title="Coming Soon" onclick="return false;">
+                      <span class="icon">
+                        <i class="fas fa-database"></i>
+                      </span>
+                      <span>Datasets（Coming Soon）</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="javascript:void(0)" role="button" aria-disabled="true"
+                      class="external-link button is-normal is-rounded is-dark is-static"
+                      title="Coming Soon" onclick="return false;">
+                      <span class="icon">
+                        <i class="fab fa-github"></i>
+                      </span>
+                      <span>GitHub（Coming Soon）</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Teaser video-->
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <!-- TODO: Replace with your teaser video -->
+          <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
+            <!-- TODO: Add your video file path here -->
+            <source src="static/videos/all1.mp4" type="video/mp4">
+          </video>
+          <!-- TODO: Replace with your video description -->
+          <h2 class="subtitle has-text-centered">
+            Qualitative results of our system across diverse real-world environments demonstrate robust zero-shot navigation under varying visual appearances and spatial configurations.
+          </h2>
+        </div>
+      </div>
+    </section>
+    <!-- End teaser video -->
+
+    <!-- Paper abstract -->
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <!-- TODO: Replace with your paper abstract -->
+              <p>
+                Monocular image-goal navigation remains a fundamental yet challenging problem in embodied intelligence. Existing end-to-end methods primarily rely on temporally homogeneous representations, which obscure the distinct temporal roles of observations in navigation. Moreover, they typically yield opaque policies and lack explicit mechanisms for metric-consistent reasoning, kinematic feasibility, and safety-aware control.
+                To this end, we propose SCTNav, a novel Scene-Constrained monocular navigation framework with Ternary spatio-temporal waypoint prediction. First, we introduce P3Net, a lightweight network for waypoint prediction that explicitly fuses Past, Present, and Prospective goal information, enabling long-horizon visual understanding with linear computational complexity.
+                Second, we develop Scene-Constrained Model Predictive Control (SCMPC). This general optimization module reconstructs metric-consistent 3D scene geometry from monocular sequences and integrates these scene constraints with robot kinematics via nonlinear MPC to generate safe motion.
+                We evaluate SCTNav in diverse simulated and real-world environments, and the results demonstrate that our method consistently outperforms state-of-the-art approaches on resource-constrained platforms.
+                </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+    <!--/ Paper video. -->
+  </div>
+    </section>
+    <!-- End paper abstract -->
+
+    <!-- Motivation (matches other sections style) -->
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">Motivation</h2>
+            <div class="content has-text-centered">
+              <img src="static/images/compare.png" alt="Motivation comparison" loading="lazy" style="max-width:1100px; width:100%; height:auto;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Method video (matches abstract width) -->
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">Method</h2>
+            <div class="content has-text-centered">
+              <video id="method-video" autoplay controls muted loop preload="metadata" style="max-width:1100px; width:100%;">
+                <source src="static/videos/method.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pipeline image (matches other sections style) -->
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">System Setup</h2>
+            <div class="content has-text-centered">
+              <img src="static/images/pipline.png" alt="Pipeline" loading="lazy" style="max-width:1100px; width:100%; height:auto;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real-world experiments -->
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">Real-World Experiments</h2>
+
+            <div class="content">
+              <h3 class="title is-4">Confined Room</h3>
+              <div class="columns is-centered">
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/indoor_1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/indoor_2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/indoor_3.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+
+              <h3 class="title is-4">Long Corridor</h3>
+              <div class="columns is-centered">
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/corridor_1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/corridor_2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/corridor_3.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+ 
+              <h3 class="title is-4">Open Outdoor</h3>
+              <div class="columns is-centered">
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/outdoor_1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/outdoor_2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/outdoor_3.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Baseline failure cases -->
+    <section class="section">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-five-sixths">
+            <h2 class="title is-3">Common Failure Modes of Baselines</h2>
+
+            <div class="content">
+              <h3 class="title is-4">Prediction Failures</h3>
+              <div class="columns is-centered">
+
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/fail_predict_effonav.mp4" type="video/mp4">
+                  </video>
+                  <p class="is-size-6">EffoNav: Outdoor Failure</p>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/fail_predict_flownav.mp4" type="video/mp4">
+                  </video>
+                  <p class="is-size-6">FlowNav: Trajectory Drift</p>
+                </div>
+              </div>
+
+              <h3 class="title is-4">Safety Failures</h3>
+              <div class="columns is-centered">
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/fail_collision_vint.mp4" type="video/mp4">
+                  </video>
+                  <p class="is-size-6">ViNT: Unsafe Prediction</p>
+                </div>
+                <div class="column">
+                  <video autoplay controls muted loop playsinline preload="metadata" style="width:100%; height:auto;">
+                    <source src="static/videos/fail_collision_gnm.mp4" type="video/mp4">
+                  </video>
+                  <p class="is-size-6">GNM: Weak Obstacle Awareness</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+      <div class="container">
+        <div class="columns is-centered">
+          <div class="column is-8">
+            <div class="content">
+
+              <p>
+                This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                  target="_blank">Academic Project Page Template</a> which was adopted from the <a
+                  href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+                 <br> This website is licensed under a <a rel="license"
+                  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+                  Commons Attribution-ShareAlike 4.0 International License</a>.
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Statcounter tracking code -->
+
+    <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+</body>
+
+</html>
